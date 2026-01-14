@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chill House Cafe – Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="admin-wrapper">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+            <div class="logo">
+                    <img src="../images/LOGO.jpg" alt="Chill House Logo">
+            </div>
+        <ul>
+            <li data-page="dashboard" class="active">Dashboard</li>
+            <li data-page="orders">Đơn hàng</li>
+            <li data-page="pending">⏳ Hóa đơn chờ</li>
+            <li data-page="inventory">Kho</li>
+            <li data-page="staff">Nhân sự</li>
+            <li data-page="reports">Doanh thu</li>
+
+            <li onclick="logout()">🚪 Đăng xuất</li>
+        </ul>
+    </aside>
+
+    <!-- Main -->
+    <main class="content">
+        <h1 id="page-title">Dashboard</h1>
+
+        <div id="page-content">
+            <p>Chào mừng đến trang quản trị Chill House Cafe ☕</p>
+        </div>
+    </main>
+
+</div>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+
+<script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyCPiwH3zOOIwvq3wYhdtISp4NoSbMmFQbY",
+    authDomain: "chill-house-cafe.firebaseapp.com",
+    databaseURL: "https://chill-house-cafe-default-rtdb.asia-southeast1.firebasedatabase.app",
+    projectId: "chill-house-cafe",
+    storageBucket: "chill-house-cafe.appspot.com",
+    messagingSenderId: "662836837448",
+    appId: "1:662836837448:web:7420022b02b0b9b3c06c7d"
+  };
+
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.database();
+</script>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>
+
+
+
+

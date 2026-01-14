@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chill House Café</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<!-- VIDEO POPUP -->
+<div class="video-modal" id="videoModal">
+    <div class="video-box">
+        <span class="close-video" id="closeVideo">&times;</span>
+
+        <video id="popupVideo" autoplay muted playsinline controls>
+            <source src="../images/3773417601-preview.mp4" type="video/mp4">
+        </video>
+    </div>
+</div>
+<div class="lightbox" id="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img class="lightbox-img" id="lightboxImg">
+</div>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="../images/LOGO.jpg" alt="Chill House Café Logo" class="logo-img">
+        <span>Chill House Café</span>
+    </div>
+
+
+   <nav class="nav">
+        <a href="#home">Trang chủ</a>
+        <a href="#special">Đặc biệt</a>
+        <a href="#menu">Thực đơn</a>
+        <a href="#about">Về chúng tôi</a>
+        <a href="#gallery">Thư viện</a>
+        <a href="#contact">Liên hệ</a>
+    </nav>
+
+
+    <a href="#" class="btn-book">Đặt bàn</a>
+</header>
+
+<!-- HERO -->
+<section id="home"class="hero">
+    <div class="hero-content">
+        <h1>
+            Nơi cà phê gặp <br>
+            <span>sự thư giãn</span>
+        </h1>
+
+        <p>
+            Trải nghiệm hương vị cà phê đặc biệt trong không gian hiện đại,
+            ấm cúng cùng với những món ăn ngon miệng
+        </p>
+
+        <div class="btns">
+            <a href="#menu" class="btn-primary">Khám phá menu</a>
+            <a href="#" class="btn-secondary">Đặt bàn ngay</a>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                ⭐ <strong>4.9</strong>
+                <span>Đánh giá</span>
+            </div>
+            <div class="stat">
+                🏆 <strong>10+</strong>
+                <span>Năm kinh nghiệm</span>
+            </div>
+            <div class="stat">
+                👥 <strong>50K+</strong>
+                <span>Khách hàng</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="why-us">
+    <h2>Tại sao chọn chúng tôi?</h2>
+    <p class="subtitle">
+        Trải nghiệm tuyệt vời với những tiện ích đặc biệt dành cho bạn
+    </p>
+
+    <div class="why-grid">
+
+        <div class="why-card bg-orange">
+            <div class="icon">
+                <i class="fas fa-mug-hot"></i>
+            </div>
+            <h3>Cà phê cao cấp</h3>
+            <p>
+                Hạt cà phê Arabica & Robusta nhập khẩu, rang xay tại chỗ
+            </p>
+        </div>
+
+        <div class="why-card bg-blue">
+            <div class="icon">
+                <i class="fas fa-wifi"></i>
+            </div>
+            <h3>Wifi miễn phí</h3>
+            <p>
+                Tốc độ cao, ổn định cho làm việc và giải trí
+            </p>
+        </div>
+
+        <div class="why-card bg-green">
+            <div class="icon">
+                <i class="fas fa-utensils"></i>
+            </div>
+            <h3>Đồ ăn tươi ngon</h3>
+            <p>
+                Menu đa dạng, được chế biến mỗi ngày
+            </p>
+        </div>
+
+        <div class="why-card bg-purple">
+            <div class="icon">
+                <i class="fas fa-music"></i>
+            </div>
+            <h3>Nhạc thư giãn</h3>
+            <p>
+                Không gian âm nhạc dễ chịu, giúp bạn thư giãn
+            </p>
+        </div>
+
+        <div class="why-card bg-pink">
+            <div class="icon">
+                <i class="fas fa-heart"></i>
+            </div>
+            <h3>Phục vụ tận tâm</h3>
+            <p>
+                Đội ngũ nhân viên chuyên nghiệp, nhiệt tình
+            </p>
+        </div>
+
+        <div class="why-card bg-indigo">
+            <div class="icon">
+                <i class="fas fa-clock"></i>
+            </div>
+            <h3>Mở cửa cả ngày</h3>
+            <p>
+                Từ sáng sớm đến tối muộn, phục vụ mọi lúc
+            </p>
+        </div>
+
+    </div>
+</section>
+<!-- SPECIAL MENU -->
+<section id="special" class="special">
+    <div class="special-badge">✨ Đặc biệt</div>
+
+    <h2>Món ăn đặc trưng</h2>
+    <p class="subtitle">
+        Những sản phẩm độc đáo được yêu thích nhất tại Chill House Café
+    </p>
+
+    <div class="special-grid">
+
+        <!-- ITEM 1 -->
+        <div class="special-card">
+            <div class="img-box">
+                <span class="tag">⭐ Best Seller</span>
+                <img src="https://i.pinimg.com/736x/ed/ac/20/edac20a52abfab5add086cbd2a9defb9.jpg" alt="">
+            </div>
+            <div class="info">
+                <h3>Signature Cà Phê Dừa</h3>
+                <p>
+                    Sự kết hợp hoàn hảo giữa cà phê đậm đà và nước cốt dừa béo ngậy
+                </p>
+
+                <div class="bottom">
+                    <span class="price">48.000đ</span>
+                    <a href="#" class="btn-order">Đặt ngay</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="special-card">
+            <div class="img-box">
+                <span class="tag">⭐ Specialty</span>
+                <img src="https://i.pinimg.com/1200x/e6/44/1b/e6441b48a7d9250670ad7146628a9fd9.jpg" alt="">
+            </div>
+            <div class="info">
+                <h3>Pour Over Coffee</h3>
+                <p>
+                    Pha chế thủ công từng ly, chiết xuất trọn vẹn hương vị
+                </p>
+
+                <div class="bottom">
+                    <span class="price">55.000đ</span>
+                    <a href="#" class="btn-order">Đặt ngay</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ITEM 3 -->
+        <div class="special-card">
+            <div class="img-box">
+                <span class="tag">⭐ Chef's Choice</span>
+                <img src="https://i.pinimg.com/736x/f6/46/fb/f646fb931e8a7a927bd19309f9cb04b4.jpg" alt="">
+            </div>
+            <div class="info">
+                <h3>Artisan Pastries</h3>
+                <p>
+                    Bánh ngọt thủ công được làm mỗi sáng bởi đầu bếp chuyên nghiệp
+                </p>
+
+                <div class="bottom">
+                    <span class="price">35.000đ</span>
+                    <a href="#" class="btn-order">Đặt ngay</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROMOTIONS -->
+<section class="promo">
+    <div class="promo-badge">🎁 Ưu đãi đặc biệt</div>
+
+    <h2>Khuyến mãi hấp dẫn</h2>
+    <p class="subtitle">
+        Đừng bỏ lỡ những ưu đãi tuyệt vời mỗi ngày tại Chill House Café
+    </p>
+
+    <div class="promo-grid">
+
+        <!-- ITEM 1 -->
+        <div class="promo-card orange">
+            <div class="promo-icon">
+                <i class="fas fa-mug-hot"></i>
+            </div>
+            <h3>Happy Hour</h3>
+            <p>Giảm 30% tất cả đồ uống</p>
+            <span class="promo-time">⏰ 14:00 – 16:00 hàng ngày</span>
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="promo-card blue">
+            <div class="promo-icon">
+                <i class="fas fa-users"></i>
+            </div>
+            <h3>Combo Nhóm</h3>
+            <p>4 đồ uống + 2 món ăn</p>
+            <span class="promo-time">💰 Chỉ 199.000đ</span>
+        </div>
+
+        <!-- ITEM 3 -->
+        <div class="promo-card purple">
+            <div class="promo-icon">
+                <i class="fas fa-gift"></i>
+            </div>
+            <h3>Khách Hàng Mới</h3>
+            <p>Voucher 50.000đ cho đơn đầu</p>
+            <span class="promo-time">🎫 Áp dụng từ 150.000đ</span>
+        </div>
+
+        <!-- ITEM 4 -->
+        <div class="promo-card green">
+            <div class="promo-icon">
+                <i class="fas fa-tags"></i>
+            </div>
+            <h3>Cuối Tuần</h3>
+            <p>Mua 2 tặng 1 đồ uống</p>
+            <span class="promo-time">🔥 Thứ 7 & Chủ Nhật</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- MENU -->
+<!-- MENU ADVANCED -->
+<section id="menu" class="menu-advanced">
+    <h2>Thực đơn</h2>
+    <p class="subtitle">Khám phá đa dạng món ăn và thức uống</p>
+
+    <!-- TOOLBAR -->
+    <div class="menu-toolbar">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Tìm món...">
+        </div>
+
+        <label class="popular-filter">
+            <input type="checkbox" id="popularOnly">
+            Chỉ món phổ biến
+        </label>
+
+        <span class="count">0 món</span>
+    </div>
+
+    <!-- TABS -->
+    <div class="menu-tabs">
+        <button class="menu-tab active" data-cat="coffee">🥤 Sinh tố </button>
+        <button class="menu-tab" data-cat="food">☕ Cafe </button>
+        <button class="menu-tab" data-cat="drink">🍽️ Đồ uống ăn nhanh </button>
+    </div>
+
+    <!-- LIST -->
+    <div class="menu-list">
+
+        <!-- COFFEE -->
+        <div class="menu-card popular" data-cat="coffee">
+            <img src="https://i.pinimg.com/1200x/ff/70/d7/ff70d7b5830e26127385c9960708a652.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Sinh Tố Táo</h3>
+            <p>Táo tươi mát, vị thanh nhẹ – giải khát và thanh lọc cơ thể.</p>
+            <div class="menu-bottom">
+                <span class="price">25.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="coffee">
+            <img src="https://i.pinimg.com/1200x/6c/0e/d6/6c0ed6b81e560ed770d060fd33176fdb.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Cà phê đen đá</h3>
+            <p>Cà phê phin truyền thống Việt Nam</p>
+            <div class="menu-bottom">
+                <span class="price">25.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="coffee">
+            <img src="https://i.pinimg.com/1200x/33/d5/06/33d5064e639617fc5b6c55799591142f.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Cà phê đen đá</h3>
+            <p>Cà phê phin truyền thống Việt Nam</p>
+            <div class="menu-bottom">
+                <span class="price">25.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="coffee">
+            <img src="https://i.pinimg.com/1200x/e6/44/1b/e6441b48a7d9250670ad7146628a9fd9.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Cà phê đen đá</h3>
+            <p>Cà phê phin truyền thống Việt Nam</p>
+            <div class="menu-bottom">
+                <span class="price">25.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="coffee">
+            <img src="https://i.pinimg.com/1200x/07/4c/ae/074cae0c13bff940dd1e164d21da28b5.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Cà phê đen đá</h3>
+            <p>Cà phê phin truyền thống Việt Nam</p>
+            <div class="menu-bottom">
+                <span class="price">25.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="coffee">
+            <img src="https://i.pinimg.com/736x/61/77/cb/6177cbcf4b84bbe64f986bff1b140ee6.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Cà phê sữa đá</h3>
+            <p>Đậm đà với sữa đặc</p>
+            <div class="menu-bottom">
+                <span class="price">28.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+
+        <!-- FOOD -->
+        <div class="menu-card" data-cat="food">
+            <img src="https://i.pinimg.com/736x/ed/ac/20/edac20a52abfab5add086cbd2a9defb9.jpg">
+            <h3>Bánh mì bơ tỏi</h3>
+            <p>Bánh mì nướng giòn thơm</p>
+            <div class="menu-bottom">
+                <span class="price">32.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card" data-cat="food">
+            <img src="https://i.pinimg.com/736x/21/96/00/219600f93f8a512359cffecaea609bd9.jpg">
+            <h3>Bánh mì bơ tỏi</h3>
+            <p>Bánh mì nướng giòn thơm</p>
+            <div class="menu-bottom">
+                <span class="price">32.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card" data-cat="food">
+            <img src="https://i.pinimg.com/736x/ea/7e/b9/ea7eb93cc58e4fcca74724dde5764b81.jpg">
+            <h3>Bánh mì bơ tỏi</h3>
+            <p>Bánh mì nướng giòn thơm</p>
+            <div class="menu-bottom">
+                <span class="price">32.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card" data-cat="food">
+            <img src="https://i.pinimg.com/1200x/16/63/77/1663771184d36a340a0cfce65f0f7b39.jpg">
+            <h3>Bánh mì bơ tỏi</h3>
+            <p>Bánh mì nướng giòn thơm</p>
+            <div class="menu-bottom">
+                <span class="price">32.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card" data-cat="food">
+            <img src="https://i.pinimg.com/736x/cc/9d/41/cc9d41202afe34f486473c407c3ba05f.jpg">
+            <h3>Bánh mì bơ tỏi</h3>
+            <p>Bánh mì nướng giòn thơm</p>
+            <div class="menu-bottom">
+                <span class="price">32.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card" data-cat="food">
+            <img src="https://i.pinimg.com/1200x/1b/23/75/1b237547d5eb33011da963e7859b2e62.jpg">
+            <h3>Bánh mì bơ tỏi</h3>
+            <p>Bánh mì nướng giòn thơm</p>
+            <div class="menu-bottom">
+                <span class="price">32.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+
+        <div class="menu-card popular" data-cat="food">
+            <img src="https://i.pinimg.com/1200x/6b/d9/8f/6bd98fdfee237e5f4ce714cbb26aa41f.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Pasta kem nấm</h3>
+            <p>Mì Ý sốt kem béo ngậy</p>
+            <div class="menu-bottom">
+                <span class="price">55.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+
+        <!-- DRINK -->
+        <div class="menu-card popular" data-cat="drink">
+            <img src="https://i.pinimg.com/1200x/2d/5c/ee/2d5ceebac62f51a512de770fe37bbaa2.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Trà đào cam sả</h3>
+            <p>Thanh mát – giải nhiệt</p>
+            <div class="menu-bottom">
+                <span class="price">38.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="drink">
+            <img src="https://i.pinimg.com/1200x/02/30/3b/02303b33085f5453c10032601721bc8e.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Trà đào cam sả</h3>
+            <p>Thanh mát – giải nhiệt</p>
+            <div class="menu-bottom">
+                <span class="price">38.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="drink">
+            <img src="https://i.pinimg.com/1200x/af/51/13/af51137ee90fc7f135c40a19c5c6b580.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Trà đào cam sả</h3>
+            <p>Thanh mát – giải nhiệt</p>
+            <div class="menu-bottom">
+                <span class="price">38.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="drink">
+            <img src="https://i.pinimg.com/736x/7c/d8/f8/7cd8f8d413ea5670eb3ddf6e24dfe572.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Trà đào cam sả</h3>
+            <p>Thanh mát – giải nhiệt</p>
+            <div class="menu-bottom">
+                <span class="price">38.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="drink">
+            <img src="https://i.pinimg.com/736x/f6/46/fb/f646fb931e8a7a927bd19309f9cb04b4.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Trà đào cam sả</h3>
+            <p>Thanh mát – giải nhiệt</p>
+            <div class="menu-bottom">
+                <span class="price">38.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="drink">
+            <img src="https://i.pinimg.com/736x/14/02/d5/1402d556838a16911f815a6dc7cef490.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Trà đào cam sả</h3>
+            <p>Thanh mát – giải nhiệt</p>
+            <div class="menu-bottom">
+                <span class="price">38.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="drink">
+            <img src="https://i.pinimg.com/736x/8a/c0/0d/8ac00dfdc4be9786dd3ca8eef6b3bd48.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Trà đào cam sả</h3>
+            <p>Thanh mát – giải nhiệt</p>
+            <div class="menu-bottom">
+                <span class="price">38.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+        <div class="menu-card popular" data-cat="drink">
+            <img src="https://i.pinimg.com/736x/a2/3a/5b/a23a5b8c660dcc313e31d02283aadfb2.jpg">
+            <span class="badge">Phổ biến</span>
+            <h3>Trà đào cam sả</h3>
+            <p>Thanh mát – giải nhiệt</p>
+            <div class="menu-bottom">
+                <span class="price">38.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+
+        <div class="menu-card" data-cat="drink">
+            <img src="https://i.pinimg.com/736x/e4/54/53/e454531f88c13439459bd605c072ac08.jpg">
+            <h3>Matcha Latte</h3>
+            <p>Trà xanh Nhật Bản</p>
+            <div class="menu-bottom">
+                <span class="price">40.000đ</span>
+                <button class="add-btn">+ Thêm</button>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="about-section" id="about">
+    <div class="about-container">
+        <!-- IMAGE -->
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="About Chill House">
+            <div class="about-badge">
+                <h3>5+</h3>
+                <p>Năm phục vụ</p>
+            </div>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="about-content">
+            <h2>Câu chuyện của chúng tôi</h2>
+
+            <p>
+                Chill House Café được thành lập với mong muốn tạo ra một không gian
+                nơi mọi người có thể tận hưởng những ly cà phê chất lượng cao trong
+                môi trường thoải mái và hiện đại.
+            </p>
+
+            <p>
+                Chúng tôi tin rằng cà phê không chỉ là đồ uống, mà còn là một trải nghiệm –
+                từ việc lựa chọn hạt cà phê, phương pháp pha chế, đến không gian thưởng thức.
+            </p>
+
+            <p>
+                Với đội ngũ barista chuyên nghiệp và đầu bếp tài năng, chúng tôi cam kết
+                mang đến cho bạn những sản phẩm tuyệt vời nhất.
+            </p>
+
+            <a href="#contact" class="about-btn">Tìm hiểu thêm</a>
+        </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="about-stats">
+        <div class="stat">
+            <h3>5+</h3>
+            <p>Năm kinh nghiệm</p>
+        </div>
+        <div class="stat">
+            <h3>10K+</h3>
+            <p>Khách hàng hài lòng</p>
+        </div>
+        <div class="stat">
+            <h3>50+</h3>
+            <p>Món ăn & đồ uống</p>
+        </div>
+        <div class="stat">
+            <h3>4.9</h3>
+            <p>Đánh giá trung bình</p>
+        </div>
+    </div>
+</section>
+<section class="stats-dark">
+    <div class="stats-header">
+        <h2>Những con số ấn tượng</h2>
+        <p>Hành trình phát triển cùng sự tin yêu của khách hàng</p>
+    </div>
+
+    <div class="stats-grid">
+        <div class="stats-item">
+            <div class="stats-icon coffee">☕</div>
+            <h3>50.000+</h3>
+            <span>Cốc cà phê</span>
+        </div>
+
+        <div class="stats-item">
+            <div class="stats-icon customer">👥</div>
+            <h3>15.000+</h3>
+            <span>Khách hàng</span>
+        </div>
+
+        <div class="stats-item">
+            <div class="stats-icon award">🏅</div>
+            <h3>25+</h3>
+            <span>Giải thưởng</span>
+        </div>
+
+        <div class="stats-item">
+            <div class="stats-icon heart">❤️</div>
+            <h3>98%</h3>
+            <span>Hài lòng</span>
+        </div>
+    </div>
+</section>
+<section class="experience-section">
+    <div class="experience-header">
+        <h2>Trải nghiệm không gian Chill House</h2>
+        <p>Khám phá bầu không khí ấm cúng và hiện đại của chúng tôi</p>
+    </div>
+
+    <!-- VIDEO PREVIEW -->
+    <div class="experience-video" id="openVideo">
+        <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb" alt="">
+    
+    </div>
+
+
+
+    <!-- VIDEO STATS -->
+    <div class="experience-stats">
+        <div class="exp-stat">
+            <h3>1M+</h3>
+            <p>Lượt xem</p>
+        </div>
+        <div class="exp-stat">
+            <h3>50K+</h3>
+            <p>Lượt thích</p>
+        </div>
+        <div class="exp-stat">
+            <h3>2K+</h3>
+            <p>Bình luận</p>
+        </div>
+    </div>
+</section>
+<section id="gallery" class="gallery-section" id="gallery">
+    <h2 class="section-title">Thư viện ảnh</h2>
+    <p class="section-desc">Những khoảnh khắc đáng nhớ tại Chill House</p>
+
+    <div class="gallery-grid">
+        <img src="../images/gallery1.jpg" alt="Gallery 1">
+        <img src="https://i.pinimg.com/1200x/1b/23/75/1b237547d5eb33011da963e7859b2e62.jpg" alt="Gallery 2">
+        <img src="https://i.pinimg.com/1200x/ff/70/d7/ff70d7b5830e26127385c9960708a652.jpg" alt="Gallery 3">
+        <img src="../images/gallery4.jpg" alt="Gallery 4">
+        <img src="https://i.pinimg.com/1200x/6c/0e/d6/6c0ed6b81e560ed770d060fd33176fdb.jpg" alt="Gallery 5">
+        <img src="https://i.pinimg.com/1200x/33/d5/06/33d5064e639617fc5b6c55799591142f.jpg" alt="Gallery 6">
+        <img src="../images/gallery7.jpg" alt="Gallery 7">
+        <img src="../images/gallery8.jpg" alt="Gallery 8">
+        <img src="https://i.pinimg.com/1200x/e6/44/1b/e6441b48a7d9250670ad7146628a9fd9.jpg" alt="Gallery 9">
+        <img src="https://i.pinimg.com/1200x/07/4c/ae/074cae0c13bff940dd1e164d21da28b5.jpg" alt="Gallery 10">
+        <img src="https://i.pinimg.com/736x/61/77/cb/6177cbcf4b84bbe64f986bff1b140ee6.jpg" alt="Gallery 11">
+        <img src="https://i.pinimg.com/736x/ed/ac/20/edac20a52abfab5add086cbd2a9defb9.jpg" alt="Gallery 12">
+        <img src="https://i.pinimg.com/736x/21/96/00/219600f93f8a512359cffecaea609bd9.jpg" alt="Gallery 13">
+        <img src="https://i.pinimg.com/736x/ea/7e/b9/ea7eb93cc58e4fcca74724dde5764b81.jpg" alt="Gallery 14">
+        <img src="https://i.pinimg.com/1200x/16/63/77/1663771184d36a340a0cfce65f0f7b39.jpg" alt="Gallery 15">
+        <img src="https://i.pinimg.com/1200x/d2/39/98/d23998d2e56196e53b1ece9c4615e9bd.jpg" alt="Gallery 16">
+        <img src="https://i.pinimg.com/1200x/6a/98/41/6a9841a5c2768b5c638a0777e7789f38.jpg" alt="Gallery 17">
+        <img src="https://i.pinimg.com/1200x/92/20/5b/92205b57800936e5e1d1a9376e5e9ac5.jpg" alt="Gallery 18">
+        <img src="https://i.pinimg.com/736x/81/c1/d3/81c1d37b8647f884c9ac1c18453cc81c.jpg" alt="Gallery 19">
+        <img src="https://i.pinimg.com/1200x/27/db/49/27db4933f53338dedfec25e71be50d61.jpg" alt="Gallery 20">
+        
+    </div>
+</section>
+<section class="testimonial-section" id="reviews">
+    <h2 class="testimonial-title">Khách hàng nói gì</h2>
+    <p class="testimonial-subtitle">
+        Những đánh giá chân thực từ khách hàng
+    </p>
+
+    <div class="testimonial-grid">
+        <!-- Card 1 -->
+        <div class="testimonial-card">
+            <div class="quote">“</div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">
+                Chill House là quán cà phê yêu thích của tôi. 
+                Không gian ấm cúng, cà phê ngon và nhân viên rất thân thiện. 
+                Tôi đến đây mỗi tuần!
+            </p>
+
+            <div class="testimonial-user">
+                <div class="avatar"></div>
+                <div>
+                    <strong>Nguyễn Minh Anh</strong>
+                    <span>Khách hàng thường xuyên</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="testimonial-card">
+            <div class="quote">“</div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">
+                Đây là nơi lý tưởng để làm việc. Wifi nhanh, 
+                không gian yên tĩnh và đồ uống tuyệt vời. 
+                Rất đáng để giới thiệu!
+            </p>
+
+            <div class="testimonial-user">
+                <div class="avatar"></div>
+                <div>
+                    <strong>Trần Quốc Việt</strong>
+                    <span>Freelancer</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="testimonial-card">
+            <div class="quote">“</div>
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">
+                Menu đa dạng, giá cả phải chăng và chất lượng tốt. 
+                Tôi đặc biệt thích cà phê dừa và bánh ngọt ở đây.
+            </p>
+
+            <div class="testimonial-user">
+                <div class="avatar"></div>
+                <div>
+                    <strong>Lê Thu Hà</strong>
+                    <span>Sinh viên</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="membership-section">
+    <div class="container">
+
+
+
+        <h2 class="section-title">Tích điểm - Nhận quà</h2>
+        <p class="section-desc">
+            Tham gia chương trình khách hàng thân thiết và nhận những ưu đãi đặc biệt
+        </p>
+
+        <div class="membership-grid">
+
+            <!-- Đồng -->
+            <div class="member-card bronze">
+                <div class="icon">⭐</div>
+                <h3>Đồng</h3>
+                <small>0 - 100 điểm</small>
+                <ul>
+                    <li>• Tích điểm 5%</li>
+                    <li>• Sinh nhật +10 điểm</li>
+                </ul>
+            </div>
+
+            <!-- Bạc -->
+            <div class="member-card silver">
+                <div class="icon">🎖️</div>
+                <h3>Bạc</h3>
+                <small>101 - 300 điểm</small>
+                <ul>
+                    <li>• Tích điểm 8%</li>
+                    <li>• Giảm 5% mọi đơn</li>
+                    <li>• Ưu tiên đặt bàn</li>
+                </ul>
+            </div>
+
+            <!-- Vàng -->
+            <div class="member-card gold">
+                <div class="icon">🎁</div>
+                <h3>Vàng</h3>
+                <small>301 - 500 điểm</small>
+                <ul>
+                    <li>• Tích điểm 10%</li>
+                    <li>• Giảm 10% mọi đơn</li>
+                    <li>• Đồ uống sinh nhật miễn phí</li>
+                </ul>
+            </div>
+
+            <!-- Kim cương -->
+            <div class="member-card diamond">
+                <div class="icon">👑</div>
+                <h3>Kim Cương</h3>
+                <small>500+ điểm</small>
+                <ul>
+                    <li>• Tích điểm 15%</li>
+                    <li>• Giảm 15% mọi đơn</li>
+                    <li>• Truy cập sự kiện VIP</li>
+                    <li>• Phục vụ ưu tiên</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<section id="contact" class="contact-section">
+    <div class="container">
+
+        <h2 class="section-title">Liên hệ với chúng tôi</h2>
+        <p class="section-desc">Chúng tôi luôn sẵn sàng phục vụ bạn</p>
+
+        <div class="contact-grid">
+
+            <!-- Thông tin -->
+            <div class="contact-info-card">
+                <h3 class="contact-title">
+                    📌 Thông tin liên lạc
+                </h3>
+
+                <div class="contact-item address">
+                    <div class="icon">📍</div>
+                    <div class="text">
+                        <strong>Địa chỉ</strong>
+                        <p>
+                            123 Phố Xốm, Hà Đông <br>
+                            TP. Hà Nội
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-item phone">
+                    <div class="icon">📞</div>
+                    <div class="text">
+                        <strong>Điện thoại</strong>
+                        <p>
+                            Hotline: 012 345 6789<br>
+                            Mobile: 098 237 8***
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-item email">
+                    <div class="icon">✉️</div>
+                    <div class="text">
+                        <strong>Email</strong>
+                        <p>
+                            Chillhousecafe@Gmail.com<br>
+                            Chillhousecafe.com
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Form -->
+            <div class="contact-form">
+                <h3>Gửi tin nhắn cho chúng tôi</h3>
+
+                <form id="contactForm">
+
+                    <div class="row">
+                        <input type="text" placeholder="Họ" required>
+                        <input type="text" placeholder="Tên" required>
+                    </div>
+
+                    <input type="email" placeholder="Email" required>
+                    <input type="tel" placeholder="Số điện thoại" required>
+
+                    <select required>
+                        <option value="">-- Chọn nội dung --</option>
+                        <option>Đặt bàn</option>
+                        <option>Góp ý</option>
+                        <option>Hợp tác</option>
+                    </select>
+
+                    <textarea placeholder="Nội dung tin nhắn của bạn..." required></textarea>
+
+                    <button type="submit">✈️ Gửi tin nhắn</button>
+
+                </form>
+            </div>
+
+        </div>
+
+        <!-- Giờ mở cửa -->
+        <div class="open-time">
+            <div class="open-header">
+                <h3>🕒 Giờ mở cửa</h3>
+                <span id="openStatus" class="status">Đang kiểm tra...</span>
+            </div>
+
+            <ul id="openList">
+                <li data-day="1">Thứ 2 <span>08:00 - 22:00</span></li>
+                <li data-day="2">Thứ 3 <span>08:00 - 22:00</span></li>
+                <li data-day="3">Thứ 4 <span>08:00 - 22:00</span></li>
+                <li data-day="4">Thứ 5 <span>08:00 - 22:00</span></li>
+                <li data-day="5">Thứ 6 <span>08:00 - 23:00</span></li>
+                <li data-day="6">Thứ 7 <span>07:00 - 23:00</span></li>
+                <li data-day="0">Chủ nhật <span>07:00 - 22:00</span></li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+<section class="newsletter">
+            <!-- FOUNDERS STYLE B -->
+        <div class="founders founders-style-b">
+
+            <h3 class="founders-title">☕ Những người đứng sau Chill House</h3>
+            <p class="founders-desc">
+                Từ tình yêu cà phê đến hành trình xây dựng một không gian chill cho mọi người
+            </p>
+
+            <div class="founders-layout">
+
+                <!-- Founder trái -->
+                <div class="founder-card small">
+                    <img src="../images/NSL.jpg" alt="Founder 2">
+                    <h4>Trần Thị B</h4>
+                    <span>Co-founder & Creative</span>
+                    <p>Người tạo nên linh hồn không gian và cảm xúc cho Chill House.</p>
+                </div>
+
+                <!-- Founder chính -->
+                <div class="founder-card main">
+                    <img src="../images/NSL.jpg" alt="Founder chính">
+                    <h4>Nguyễn Văn A</h4>
+                    <span>Founder & CEO</span>
+                    <p>
+                        Người đặt nền móng cho Chill House – nơi cà phê không chỉ để uống
+                        mà còn để tận hưởng và kết nối.
+                    </p>
+                </div>
+
+                <!-- Founder phải -->
+                <div class="founder-card small">
+                    <img src="../images/NSL.jpg" alt="Founder 3">
+                    <h4>Lê Văn C</h4>
+                    <span>Co-founder & Operations</span>
+                    <p>Đảm bảo mọi trải nghiệm tại quán luôn chỉn chu và chất lượng.</p>
+                </div>
+
+            </div>
+        </div>
+
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Brand -->
+        <div class="footer-col">
+            <div class="footer-brand">
+                ☕ Chill House Café
+            </div>
+            <p>
+                Không gian thư giãn hiện đại với cà phê chất lượng cao và đồ ăn
+                ngon miệng. Nơi lý tưởng để làm việc, học tập và gặp gỡ bạn bè.
+            </p>
+
+            <div class="social-icons">
+                <a href="https://www.facebook.com/profile.php?id=61579925235088" class="social facebook" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61579925235088" class="social instagram" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61579925235088" class="social twitter" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61579925235088" class="social youtube" aria-label="YouTube">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Links -->
+        <div class="footer-col">
+            <h4>Liên kết nhanh</h4>
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Thực đơn</a></li>
+                <li><a href="#">Về chúng tôi</a></li>
+                <li><a href="#">Thư viện</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-col">
+            <h4>Liên hệ</h4>
+            <p>123 Phố Xốm, Hà Đông </p>
+            <p>TP. Hà Nội </p>
+            <p>0982378***</p>
+            <p>Chillhousecafe@Gmail.com</p>
+            <p>Chillhousecafe.com</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>Chill House Café. Hoàng Minh Quân ❤️ Made with in Vietnam</p>
+        <div class="footer-policy">
+            <a href="#">Chính sách bảo mật</a>
+            <a href="#">Điều khoản sử dụng</a>
+        </div>
+    </div>
+</footer>
+<button id="backToTop" class="back-to-top">↑</button>
+<div class="contact-fab">
+    <button class="fab-main" id="fabMain">+</button>
+    <div class="fab-actions" id="fabActions">
+    <a href="tel:0901234567" class="fab-circle phone" data-label="Gọi điện">
+        📞
+    </a>
+
+    <a href="https://zalo.me/0901234567" target="_blank"
+       class="fab-circle zalo" data-label="Chat Zalo">
+        💬
+    </a>
+
+    <a href="#contact" class="fab-circle booking" data-label="Đặt bàn">
+        📅
+    </a>
+</div>
+</div>
+<!-- ===== BOOKING MODAL ===== -->
+<div class="booking-modal" id="bookingModal">
+    <div class="booking-box">
+        <span class="close-booking" id="closeBooking">&times;</span>
+
+        <h2>📅 Đặt bàn Chill House Café</h2>
+
+        <form id="bookingForm">
+            <input type="text" placeholder="Họ và tên" required>
+            <input type="tel" placeholder="Số điện thoại" required>
+            <input type="email" placeholder="Email (không bắt buộc)">
+            
+            <div class="row">
+                <input type="date" required>
+                <input type="time" required>
+            </div>
+
+            <select required>
+                <option value="">Số lượng khách</option>
+                <option>1 - 2 người</option>
+                <option>3 - 4 người</option>
+                <option>5 - 8 người</option>
+                <option>Trên 8 người</option>
+            </select>
+
+            <textarea placeholder="Ghi chú thêm (không bắt buộc)"></textarea>
+
+            <button type="submit">✅ Xác nhận đặt bàn</button>
+        </form>
+    </div>
+</div>
+<!-- ===== SUCCESS MODAL ===== -->
+<div class="success-modal" id="successModal">
+    <div class="success-box">
+        <svg class="checkmark" viewBox="0 0 52 52">
+            <circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+            <path class="checkmark-check" fill="none"
+                  d="M14 27l7 7 17-17"/>
+        </svg>
+
+        <h3 id="successText"></h3>
+    </div>
+</div>
+<div class="success-modal" id="successModal">
+    <div class="success-box">
+        <svg class="checkmark" viewBox="0 0 52 52">
+            <circle class="checkmark-circle" cx="26" cy="26" r="25"/>
+            <path class="checkmark-check" d="M14 27l7 7 17-17"/>
+        </svg>
+
+        <h3 id="successText"></h3>
+    </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
